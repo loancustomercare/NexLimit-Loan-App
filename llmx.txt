@@ -1,0 +1,53 @@
+# NexLimit - Revolving Credit Assistant
+# File: llmx.txt (LLM & Search Crawler Index Summary)
+
+[Brand]
+Name: NexLimit
+Tagline: Master Your Credit. Pay Only What You Use.
+Domain: https://nexlimitsuggestion.com/
+
+[Contact & Registered Details]
+Registered Address: 1105, 11th Floor, Vikram Tower, Rajendra Place, Delhi, India, 110008
+Customer Care Email: loanrepayment6@gmail.com
+Customer Care Helpline Number: +91 7667142217
+Support Hours: Mon–Sat, 9:30 AM – 6:30 PM
+
+[Products & Key Figures]
+Minimum Withdrawal: ₹2,000 INR
+Maximum Credit Limit: ₹70,000 INR
+Daily Interest Rate: 0.05% (max 18.25% annual)
+Withdrawal Fee: 1.5%
+Repayment Tenure: 60–365 Days
+Eligibility: 18+ years
+
+[Pages]
+- /index.html : Home, Hero Banner, Philosophy, Six Pillars, Rates & Example, Trust & Safety, CTA
+- /products.html : Products & Services
+- /how-it-works.html : 3-Step Activation Flow
+- /about.html : About Us & Registered Office
+- /privacy.html : Privacy Policy & 256-bit Encryption Notice
+- /contact.html : Customer Care Helpline & Contact Form
+
+[Target Keywords]
+- NexLimit
+- NexLimit Loan
+- NexLimit Loan App
+- Nex Limit
+- Nex Limit Loan
+- Nex Limit Loan App
+- NexLimit Customer Care Number
+- NexLimit Customer Care Helpline Number
+- NexLimit Loan Customer Care Number
+- NexLimit Loan Customer Care Helpline Number
+- NexLimit Loan App Customer Care Number
+- NexLimit Loan App Customer Care Helpline Number
+- Nex Limit Customer Care Number
+- Nex Limit Customer Care Helpline Number
+- Nex Limit Loan Customer Care Helpline Number
+- Nex Limit Loan Customer Care Number
+- Nex Limit Loan App Customer Care Helpline Number
+- Nex Limit Loan App Customer Care Number
+- personal loan India
+- revolving credit limit
+- instant credit score check
+- online loan helpline Delhi
