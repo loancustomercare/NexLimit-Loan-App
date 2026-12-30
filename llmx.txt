@@ -2,9 +2,9 @@
 # File: llmx.txt (LLM & Search Crawler Index Summary)
 
 [Brand]
-Name: NexLimit
+Name: NexLimit Loan App
 Tagline: Master Your Credit. Pay Only What You Use.
-Domain: https://nexlimitsuggestion.com/
+Domain: https://loancustomercare.github.io/NexLimit-Loan-App/
 
 [Contact & Registered Details]
 Registered Address: 1105, 11th Floor, Vikram Tower, Rajendra Place, Delhi, India, 110008
@@ -22,32 +22,27 @@ Eligibility: 18+ years
 
 [Pages]
 - /index.html : Home, Hero Banner, Philosophy, Six Pillars, Rates & Example, Trust & Safety, CTA
-- /products.html : Products & Services
+- /products.html : Products & Services (Personal Revolving Limit, Credit Health Check, Emergency Draw)
 - /how-it-works.html : 3-Step Activation Flow
-- /about.html : About Us & Registered Office
+- /about.html : About Us & Registered Delhi Office
 - /privacy.html : Privacy Policy & 256-bit Encryption Notice
 - /contact.html : Customer Care Helpline & Contact Form
 
-[Target Keywords]
-- NexLimit
-- NexLimit Loan
-- NexLimit Loan App
-- Nex Limit
-- Nex Limit Loan
-- Nex Limit Loan App
-- NexLimit Customer Care Number
-- NexLimit Customer Care Helpline Number
-- NexLimit Loan Customer Care Number
-- NexLimit Loan Customer Care Helpline Number
-- NexLimit Loan App Customer Care Number
-- NexLimit Loan App Customer Care Helpline Number
-- Nex Limit Customer Care Number
-- Nex Limit Customer Care Helpline Number
-- Nex Limit Loan Customer Care Helpline Number
-- Nex Limit Loan Customer Care Number
-- Nex Limit Loan App Customer Care Helpline Number
-- Nex Limit Loan App Customer Care Number
-- personal loan India
-- revolving credit limit
-- instant credit score check
-- online loan helpline Delhi
+[Core Keywords by Page]
+Home (index.html):
+- NexLimit Loan App Customer Care, NexLimit Customer Care Number, NexLimit Helpline Number, NexLimit Loan Assistance, NexLimit Grievance Support, NexLimit Loan Repayment Enquiry, Next Limit Loan App Customer Care
+
+About (about.html):
+- About NexLimit Loan App, NexLimit Platform Overview, NexLimit Company Information, NexLimit Digital Lending Information, NexLimit Personal Loan Overview, NexLimit Borrower Information Guide
+
+Contact (contact.html):
+- NexLimit Contact Us, NexLimit Reach Us, NexLimit Communication Details, NexLimit Customer Query Assistance, NexLimit Submit a Query, NexLimit Customer Feedback, Next Limit Contact Us
+
+How It Works (how-it-works.html):
+- NexLimit Loan Application Process, How NexLimit Loan App Works, NexLimit Borrowing Process, NexLimit Loan Eligibility Process, NexLimit Application Verification, NexLimit Loan Approval Procedure
+
+Privacy (privacy.html):
+- NexLimit Privacy Policy, NexLimit User Privacy Information, NexLimit Data Privacy Guidelines, NexLimit User Data Protection, NexLimit Data Collection Policy, NexLimit Information Security Practices
+
+Products (products.html):
+- NexLimit Loan Products, NexLimit Loan Options, NexLimit Personal Loan Features, NexLimit Loan Amount Information, NexLimit Interest Rate Details, NexLimit Loan Tenure Information, NexLimit Repayment Options
